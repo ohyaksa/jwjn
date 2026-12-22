@@ -1,5 +1,5 @@
-/* RC4.5: encrypted program shell only. Never cache data or intercepted file picker contents. */
-const CACHE='jwjn-program-rc45-v2',BASE=new URL('./',self.registration.scope);
+/* v1.0: encrypted program shell only. Never cache data or intercepted file picker contents. */
+const CACHE='jwjn-program-v1-release',BASE=new URL('./',self.registration.scope);
 const allowed=new Set(['','index.html','manifest.webmanifest','icon-192.png','icon-512.png'].map(s=>new URL(s,BASE).href));
 const entry=new URL('index.html',BASE).href;
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll([...allowed]);await self.skipWaiting()})()));
